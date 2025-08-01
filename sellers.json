@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Amit Electronics",
+    "product": "Bluetooth Speaker",
+    "city": "Raipur",
+    "price": "₹1,299",
+    "contact": "9876543210"
+  },
+  {
+    "name": "Mohan Fashion Hub",
+    "product": "Kurtis Combo",
+    "city": "Nagpur",
+    "price": "₹799",
+    "contact": "9123456789"
+  }
+]
+https://affiliate-api.flipkart.net/affiliate/api/YOUR-AFFILIATE-ID.json

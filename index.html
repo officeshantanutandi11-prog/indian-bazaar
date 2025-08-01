@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <meta charset="UTF-8">
+  <title>Indian Bazar - Best Deals</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🛍️ Indian Bazar</h1>
+    <input type="text" id="search" placeholder="Search Products..." />
+  </header>
+  <!--“Shop by Platform” with Logos + Affiliate Links-->
+<section>
+  <h2>🛒 Shop by Platform</h2>
+  <div id="platforms">
+    <a href="https://amzn.to/YOUR_AFFILIATE_LINK" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+    </a>
+    <a href="https://www.flipkart.com/YOUR_AFFILIATE_LINK" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Flipkart_logo.png" alt="Flipkart">
+    </a>
+    <a href="https://myntra.com/YOUR_AFFILIATE_LINK" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Myntra_Logo.png" alt="Myntra">
+    </a>
+    <a href="https://meesho.com/YOUR_AFFILIATE_LINK" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Meesho_Logo_Full.png/512px-Meesho_Logo_Full.png" alt="Meesho">
+    </a>
+  </div>
+</section>
+<!-- Products Section Start -->
+<section id="products" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; padding: 20px;">
+  
+  <div class="card">
+    <img src="https://via.placeholder.com/200x200" alt="Product 1">
+    <h3>Smart Watch</h3>
+    <p>₹1,499 Only</p>
+    <a href="https://www.amazon.in/your-affiliate-link" target="_blank">Buy Now</a>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/200x200" alt="Product 2">
+    <h3>Wireless Earbuds</h3>
+    <p>₹999 Only</p>
+    <a href="https://www.flipkart.com/your-affiliate-link" target="_blank">Buy Now</a>
+  </div>
+
+  <!-- More cards can be added similarly -->
+
+</section>
+<!-- Products Section End -->
+
+<!--Local Seller Section-->
+<section id="local-sellers">
+  <h2>🧑‍🌾 Local Sellers</h2>
+  <div id="seller-list"></div>
+</section>
+
+  <section>
+    <h2>🔥 Trending Products</h2>
+    <div id="product-list"></div>
+  </section>
+
+  <section>
+    <h2>🏪 Local Sellers</h2>
+    <div id="seller-list"></div>
+  </section>
+
+  <footer>
+<!-- Disclaimer Link -->
+    <a href="#" onclick="openDisclaimer()">Affiliate Disclaimer</a>
+    
+<!-- Hidden Disclaimer Modal -->
+<div id="disclaimerModal" style="display:block; position:fixed; top:0; left:0; width:100%; height:100%; background-color:rgba(0,0,0,0.5);">
+  <div style="background:white; max-width:600px; margin:10% auto; padding:20px; border-radius:10px; position:relative;">
+    <span onclick="closeDisclaimer()" style="position:absolute; top:10px; right:20px; cursor:pointer; font-size:20px;">&times;</span>
+    <h2>Affiliate Disclaimer</h2>
+    <p>
+      This site contains affiliate links. We may earn a small commission when you buy through our links — at no extra cost to you.
+    </p>
+    <p>
+      We only recommend products we trust. Your support helps us grow.
+    </p>
+  </div>
+</div>
+    <p>© 2025 Indian Bazar. Built by Shantanu.</p>
+    
+
+ </footer>
+  <script>
+  function openDisclaimer() {
+    document.getElementById('disclaimerModal').style.display = 'block';
+  }
+  function closeDisclaimer() {
+    document.getElementById('disclaimerModal').style.display = 'none';
+  }
+ 
+
+</script>
+ 
+  <script src="script.js"></script>
+ 
+
+</body>
+</html>
